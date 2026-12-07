@@ -10,96 +10,27 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 2. Windows 10
 3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
+## PROCEDURE:
+  Open Autodesk Fusion 360 on the computer and wait for the software to load completely.
+  5.Click on File → New Design to create a new design workspace. Change the document units to Millimetres  by selecting Document Settings and choosing millimetres .
 
-## STEP-2:  Select the Sketch Plane
- Select the TOP (XY) Plane
+ 6.Select the XY Plane and click on Create Sketch to start designing the base plate. Draw a capsule-shaped base plate using two semicircles connected by two         straight lines. Set the overall length to 88 mm and the width to approximately 32 mm.
+ <img width="289" height="456" alt="Screenshot 2026-10-23 214519" src="https://github.com/user-attachments/assets/2690a1f6-dae6-4439-af3f-d1d6ecb97a67" /> <br>
+ 7.Position the two semicircular ends symmetrically and maintain a centre-to- centre distance of 56 mm between them. Finish the sketch and select the closed base    profile. Use the Extrude  command to give the base plate a thickness of approximately 8 mm.
+ 8.Select the top surface of the base plate and create a new sketch for the mounting holes. Draw two circles of diameter 16 mm (Ø16) at the centre of the two        semicircular ends.
+ <img width="224" height="282" alt="Screenshot 2026-10-23 214530" src="https://github.com/user-attachments/assets/0c179a08-7b9b-45dd-994c-8dd024720f5a" /> <br>
+ 9.Finish the sketch and use the Extrude Cut command to create two through-holes in the base plate. Select the appropriate vertical plane and create a new sketch    for the central supporting structure.
+ 10.Draw the central upright support profile according to the front view of the given engineering drawing. Maintain the required width and height, and use sloping   lines to form the tapered shape.
+ <img width="242" height="394" alt="Screenshot 2026-10-23 214541" src="https://github.com/user-attachments/assets/96683502-6378-4a4a-8185-fa47e4f1f88d" /> <br>
+ 11.Finish the sketch and use the Extrude command to give the central support the required thickness. Select Join to connect it properly to the base plate.
+ 12.Create another sketch on the top portion of the central support to design the horizontal connecting platform.
+13.Draw a rectangular profile for the upper platform, keeping it aligned with the central support and following the proportions shown in the 3D reference image Use the Extrude command to give the upper platform the required thickness and join it with the supporting structure.
 
-## STEP-3: Create a Sketch 
-1.  Select Sketch > Rectangle > Center Rectangle.
-2.  Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.  Click once to begin placing the rectangle.
-4.  Type the Tab button and enter the values 56 mm and 18mm for the width and height respectively.
-5.  Select Sketch > Arc > Center point arc.
-6.  Click again to place the value (Both end of the sketch). You should see the cursor snap to this location
-7.  Type the Tab button and enter the values R 18mm
-8.  Select Sketch > circle > Center point circle.
-9.  Click again to place the value (Both side of the sketch). You should see the cursor snap to this location
-10. Type the Tab button and enter the values dia 16mm
-11. Click again to place the sketch.
-12. Click Finish Sketch after completing.
 
-## STEP-4: Extrude Sketch in XY Plane
-1.	Select Extrude.
-2.	Select the sketch.
-3.	Click again to place the value.
-4.	Type in the value of 8mm. 
-5.	Press ENTER to accept the value.
 
-## STEP-5:  Start the sketch command
-   Select Sketch > Create Sketch.
+ 
 
-## STEP-6: Select the Sketch Plane
-	Select the TOP SURFACE of the 3D block 
-  
-## STEP-7: Create a RECTANGLE 
-1.	Select Sketch > RECTANGLE  > CENTER RECTANGLE.
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the RECTANGLE.
-4.	Type the Tab button and enter the values 40mm and 10mm for the width and height respectively
-5.	Click again to place the RECTANGLE.
-6.	Click Finish Sketch after completing.
 
-## STEP-8:  Extrude RECTANGLE 
-1.	Select Extrude.
-2.	Select the Rectangle sketch.
-3.	Click again to place the value.
-4.	Type in the value of 32mm. 
-5.	Press ENTER to accept the value.
-
-## STEP-9: Create a TRIANGLE 
-1.	Select Sketch > TRIANGLE > CENTER TRIANGLE .
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the TRIANGLE.
-4.	Type the Tab button and enter the values 32mm and 12mm for the width and height respectively
-5.	Click again to place the TRIANGLE.
-6.	Click Finish Sketch after completing.
-
-## STEP-10:  Extrude TRIANGLE
-1.	Select Extrude.
-2.	Select the TRIANGLE sketch.
-3.	Click again to place the value.
-4.	Type in the value of 6mm in both direction option. 
-5.	Press ENTER to accept the value.
-
-## STEP-11: Create a PENTAGON 
-1.	Select Sketch > polygon > circumscribed polygon.
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the polygon.
-4.	Type the Tab button and enter the values 40mm and 30mm, for the width and height respectively and Choose 3 Side
-5.	Click again to place the polygon.
-6.	Click Finish Sketch after completing.
-
-## STEP-12: Extrude PENTAGON
-1.	Select Extrude.
-2.	Select the PENTAGON sketch.
-3.	Click again to place the value.
-4.	Type in the value of 10mm. 
-5.	Press ENTER to accept the value.
-
-## STEP-13: Create a CIRCLE 
-1.	Select Sketch > CIRCLE > CENTER CIRCLE.
-2.	Now hover over the origin (Pentagan end side) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the CIRCLE.
-4.	Type the Tab button and enter the value DIA 30mm and 20mm, inner and outer diameter respectively .
-5.	Click again to place the circle.
-6.	Click Finish Sketch after completing.
-
-## STEP-14:  Extrude CIRCLE 
-1.	Select Extrude.
-2.	Select the pentogan sketch.
-3.	Click again to place the value.
-4.	Type in the value of 10mm on both side. 
-5.	Press ENTER to accept the value.
 
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198523331-05ace360-502b-4569-b9b4-31c60e3cd554.png)
